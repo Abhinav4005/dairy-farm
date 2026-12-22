@@ -55,7 +55,8 @@ export const ModelName = {
   Tenant: 'Tenant',
   Membership: 'Membership',
   Farm: 'Farm',
-  FarmMembership: 'FarmMembership'
+  FarmMembership: 'FarmMembership',
+  Session: 'Session'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -80,6 +81,7 @@ export const UserScalarFieldEnum = {
   fullName: 'fullName',
   status: 'status',
   emailVerifiedAt: 'emailVerifiedAt',
+  password: 'password',
   createdAt: 'createdAt',
   updatedAt: 'updatedAt'
 } as const
@@ -142,6 +144,19 @@ export const FarmMembershipScalarFieldEnum = {
 } as const
 
 export type FarmMembershipScalarFieldEnum = (typeof FarmMembershipScalarFieldEnum)[keyof typeof FarmMembershipScalarFieldEnum]
+
+
+export const SessionScalarFieldEnum = {
+  id: 'id',
+  userId: 'userId',
+  refreshToken: 'refreshToken',
+  expiresAt: 'expiresAt',
+  revokedAt: 'revokedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type SessionScalarFieldEnum = (typeof SessionScalarFieldEnum)[keyof typeof SessionScalarFieldEnum]
 
 
 export const SortOrder = {

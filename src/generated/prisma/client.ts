@@ -66,3 +66,8 @@ export type Farm = Prisma.FarmModel
  * 
  */
 export type FarmMembership = Prisma.FarmMembershipModel
+/**
+ * Model Session
+ * 
+ */
+export type Session = Prisma.SessionModel

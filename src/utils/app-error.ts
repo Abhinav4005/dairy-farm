@@ -1,0 +1,25 @@
+export class AppError extends Error {
+    public readonly statusCode: number;
+    public readonly isOperational: boolean;
+    public readonly details?: unknown;
+
+    constructor(
+        message: string,
+        statusCode= 500,
+        isOperational= true,
+        details?: unknown,
+    ) {
+        super(message);
+
+        this.statusCode = statusCode;
+        this.isOperational = isOperational;
+
+        if(details !== undefined){
+            this.details = details;
+        }
+
+        this.name = "AppError";
+
+        Error.captureStackTrace(this, this.constructor);
+    }
+}
